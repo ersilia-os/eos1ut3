@@ -29,16 +29,16 @@ Last packaged on 2026-08-31.
 Below are the **Output Columns** of the model:
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| feat_00 | float |  | USRCAT feature index 0 |
-| feat_01 | float |  | USRCAT feature index 1 |
-| feat_02 | float |  | USRCAT feature index 2 |
-| feat_03 | float |  | USRCAT feature index 3 |
-| feat_04 | float |  | USRCAT feature index 4 |
-| feat_05 | float |  | USRCAT feature index 5 |
-| feat_06 | float |  | USRCAT feature index 6 |
-| feat_07 | float |  | USRCAT feature index 7 |
-| feat_08 | float |  | USRCAT feature index 8 |
-| feat_09 | float |  | USRCAT feature index 9 |
+| feat_00 | float | high | USRCAT feature index 0 |
+| feat_01 | float | high | USRCAT feature index 1 |
+| feat_02 | float | high | USRCAT feature index 2 |
+| feat_03 | float | high | USRCAT feature index 3 |
+| feat_04 | float | high | USRCAT feature index 4 |
+| feat_05 | float | high | USRCAT feature index 5 |
+| feat_06 | float | high | USRCAT feature index 6 |
+| feat_07 | float | high | USRCAT feature index 7 |
+| feat_08 | float | high | USRCAT feature index 8 |
+| feat_09 | float | high | USRCAT feature index 9 |
 
 _10 of 60 columns are shown_
 ### Source and Deployment
