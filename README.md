@@ -51,7 +51,7 @@ _10 of 60 columns are shown_
 
 ### Resource Consumption
 - **Model Size (Mb):** `1`
-- **Environment Size (Mb):** `5676`
+- **Environment Size (Mb):** `6425`
 - **Image Size (Mb):** `5639.48`
 
 **Computational Performance (seconds):**
