@@ -1,0 +1,27 @@
+{
+  "eos_id": "eos1ut3",
+  "slug": "molfeat-usrcat",
+  "task": "Representation",
+  "subtask": "Featurization",
+  "status": "no_training_set",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "none",
+      "status": "none",
+      "dataset_role": "none",
+      "reason_code": "rules",
+      "reason": "RDKit USRCAT: 60 shape and pharmacophore moments from one ETKDGv3 conformer minimised with UFF, using fixed published parameters; nothing fitted.",
+      "evidence": "model/framework/code/main.py: dm.conformers.generate(n_confs=1, minimize_energy=True), FPVecTransformer(kind='usrcat'); molfeat 0.11.0 calc/shape.py:73 calls rdMolDescriptors.GetUSRCAT (fixed SMARTS); datamol 0.12.1 conformers/_conformers.py generate; model/checkpoints holds only README.md",
+      "confidence": "high"
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and provenance.csv)",
+    "collected": "October 2026",
+    "converted": "2026-12-28"
+  }
+}
